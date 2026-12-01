@@ -11,3 +11,4 @@ git@github.com:wcarhart/koi.git
 git@github.com:wcarhart/loopset.git
 git@github.com:wcarhart/miko.git
 git@github.com:wcarhart/wcarhart.git
+git@github.com:wcarhart/lotto.git
