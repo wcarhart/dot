@@ -1,6 +1,6 @@
 <p align="center"><img alt="dot logo" src="logo.png" width="560" /></p>
 
-Dotfiles and related tools. Specifically designed for Bash 5.2+ on macOS. Evolved from [konphig](https://github.com/wcarhart/konphig).
+<p align="center">Dotfiles and related tools. Specifically designed for Bash 5.2+ on macOS. Evolved from <a href="https://github.com/wcarhart/konphig">konphig</a>.</p>
 
 ## Install
 If you're on a fresh machine or haven't ever installed dot, clone the repository and then run `install.sh` (_not_ `scripts/install.sh`). Then change your default shell and restart your terminal.
