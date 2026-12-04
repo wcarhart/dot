@@ -20,6 +20,7 @@ brew "telnet"
 brew "tmux"
 brew "tree"
 
+cask "bambu-studio"
 cask "brave-browser"
 cask "claude-code"
 cask "codex"
